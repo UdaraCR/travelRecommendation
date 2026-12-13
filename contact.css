@@ -1,0 +1,32 @@
+main h1 {
+  font-size: 3.2rem;
+  text-transform: uppercase;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  padding: 24px;
+  border-radius: 10px;
+  text-align: left;
+  background: rgb(16 46 59 / 0.85);
+}
+
+.contact-form input,
+.contact-form input[type="text"],
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.contact-form button {
+  margin-top: 8px;
+  background: #0b6e66;
+}

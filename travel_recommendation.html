@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TravelRec.</title>
+    <link rel="stylesheet" href="./travel_recommendation.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600&display=swap" rel="stylesheet">
+</head>
+
+    <body>
+        <nav><h1>&#9992;&#65038; TravelRec.</h1>
+            <ul>
+            <li><a href="./travel_recommendation.html" id="home">Home </a></li>
+            <li><a href="./about.html" id="about">About Us </a></li>
+            <li><a href="./contact.html" id="contact">Contact Us </a></li>
+            </ul>
+
+            <div class="search">
+                <input type="text" id="searchInput" placeholder="Enter a destination or keyword">
+                <button type="button" id="btnSearch">Search</button>
+                <button type="button" id="btnClear">Clear</button>
+            </div>
+        </nav>
+         
+        <aside class="social">
+            <a href="https://x.com" target="_blank" aria-label="Twitter">&#128038; T</a>
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook">&#128216; F</a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram">&#128247; I</a>
+            <a href="https://youtube.com" target="_blank" aria-label="YouTube">&#9654;&#65038; Y</a>
+        </aside>
+
+        <main>
+            <section class="hero">
+            <h1>Explore Dream<br>Destination</h1>
+            <p>TravelRec. helps you discover popular destinations. Search for beaches, temples or countries
+                to see recommended places with photos and descriptions, then start planning your next trip.</p>
+            <br>
+            <a class="button" href="contact.html">Book Now</a>
+            </section>
+
+            <section id="results" class="results"></section>
+        </main>
+
+        <div id="clock" class="clock"></div>
+
+        <script src="./travel_recommendation.js"></script>
+    </body>
+</html>
